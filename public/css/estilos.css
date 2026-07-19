@@ -1,0 +1,183 @@
+body {
+    background-color: #0f0f0f;
+    background-image: url('../imgs/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f1f1f1;
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 10px 30px;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-header {
+    height: 3.5rem; 
+    width: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.8); 
+    border: 2px solid #3f3f3f; 
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+a {
+    color: #3ea6ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover { text-decoration: underline; }
+
+form {
+    background-color: rgba(33, 33, 33, 0.95);
+    padding: 15px;
+    border-radius: 12px;
+    max-width: 600px;
+    border: 1px solid #3f3f3f;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    background-color: #121212;
+    color: #ffffff;
+    border: 1px solid #3f3f3f;
+    padding: 8px;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background-color: #ff0000; }
+
+.lista-pinkos {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-pinkos > li {
+    background-color: rgba(33, 33, 33, 0.9);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #3f3f3f;
+    font-size: 0.9em;
+    line-height: 1.4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-pinko {
+    flex-grow: 1;
+}
+
+.img-pinko-lista {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-left: 20px;
+    border: 2px solid #3f3f3f;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 10px 0;
+}
+
+.enlace-secundario {
+    color: #aaaaaa;
+    font-size: 0.9em;
+    margin-left: 10px;
+}
+
+/* Ocultar elementos nativos de Tailwind */
+nav .flex.justify-between { display: none; }
+p.small, .text-muted { display: none; }
+
+.pagination {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    padding: 0;
+    gap: 5px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.pagination li a, .pagination li span {
+    background-color: #212121;
+    color: #f1f1f1;
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #3f3f3f;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 0.85em;
+}
+
+.pagination li.active span {
+    background-color: #cc0000;
+    color: white;
+    border: 1px solid #cc0000;
+}
+
+@media (max-width: 768px) {
+    .lista-pinkos > li { flex-direction: column; text-align: left; align-items: flex-start; }
+    .img-pinko-lista { margin-left: 0; margin-top: 10px; width: 100%; height: auto; max-height: 200px; }
+}
+.tarjeta-detalle {
+    background-color: rgba(33, 33, 33, 0.95);
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+    border: 1px solid #3f3f3f;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    margin-top: 20px;
+}
+
+.tarjeta-detalle p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.tarjeta-detalle ul li {
+    background: transparent;
+    border: none;
+    padding: 5px 0;
+    margin: 0;
+    list-style-type: disc;
+    margin-left: 20px;
+}
